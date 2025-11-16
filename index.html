@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSneak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=1">
+</head>
+<body>
+    <header>
+        <h1>Project Paarth</h1><br>
+    </header>
+    <section>
+        <div class="grid_container">
+            <div id="data" class="box">Fetching Data....</div>
+            <div id="location" class="box"></div>
+            <div id="feedback" class="box">
+                <form>
+                    <h2 style="font-size: 40px;">We Value Your Feedback!</h2>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <label for="email">Your Gmail ID:</label>
+                    <input type="email" id="email" placeholder="example@gmail.com">
+                    <label for="rating">Your Rating:</label>
+                    <select id="rating">
+                        <option value="">Select Rating</option>
+                        <option value="1✶">1✶</option>
+                        <option value="2✶✶">2✶✶</option>
+                        <option value="3✶✶✶">3✶✶✶</option>
+                        <option value="4✶✶✶✶">4✶✶✶✶</option>
+                        <option value="5✶✶✶✶✶">5✶✶✶✶✶</option>
+                    </select>
+                    <label for="message">Your Feedback:</label>
+                    <textarea id="message" rows="4" placeholder="Write your feedback here..."></textarea>
+                    <button type="button" onclick="submitFeedback()">Submit</button>
+                </form>
+            </div>
+            <div id="response" class="box">Response status</div>
+        </div>
+    </section>
+    <br><br>
+    <section>
+        <h2 style="text-align:left;">Team TechSneak</h2>
+        <ul class="list">
+            <li>Samarth Sharma</li>
+            <li>Kaushal Yadav</li>
+            <li>Saurabh</li>
+            <li>Shiva Awasthi</li>
+        </ul>
+    </section>
+    <img src="istockphoto-1445426863-612x612.jpg" id="chatbotLogo" alt="Chatbot Logo">
+    <div id="chatbot-container">
+        <div id="chat-header">Saarthi</div>
+        <div id="chat-box"></div>
+        <input id="chat-input" type="text" placeholder="Type your message...">
+    </div>
+    <script src="{{ url_for('static', filename='cursor_trail.js') }}?v=1"></script>
+    <script src="{{ url_for('static', filename='script.js') }}?v=1"></script>
+</body>
+</html>
